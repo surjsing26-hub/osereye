@@ -89,6 +89,7 @@ cd osereye
 ### 3. Run
 
 ```bash
+chmod +x osereye.sh
 ./osereye.sh
 ```
 
